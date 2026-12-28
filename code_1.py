@@ -54,8 +54,8 @@
 # print("product: ", product)
 
 #STRING OPERATIONS:
-name = "Captain America"
-grade = 'A'
+# name = "Captain America"
+# grade = 'A'
 
 # print(name.upper())
 # print(name.lower())
@@ -78,12 +78,35 @@ grade = 'A'
 # a = float(input("Price of product_1: "))
 # b = float(input("Price of product_2: "))
 # c = float(input("Price of product_3: "))
-name = input("Enter a superhero name: ")
-superhero_name = input("Enter a superhero name: ")
-starts_with_s = superhero_name.lower().startswith("s")
-print("Does the name start with S or s?", starts_with_s)
+# name = input("Enter a superhero name: ")
+# superhero_name = input("Enter a superhero name: ")
+# starts_with_s = superhero_name.lower().startswith("s")
+# print("Does the name start with S or s?", starts_with_s)
 
 # sum = a + b + c
 # avg  = (a + b + c)/2
 # print("sum: ", sum)
 # print("avg : ", avg )
+
+
+
+#ARITHMETIC OPERATIONS
+# print(4+5)
+# print(5-2)
+# print(5*4)
+# print(5/5)
+# print(5//3)
+# print(5 % 2) #modulo - remainder
+# print(5**2)
+
+
+#ASSIGNMENT OPERATOR
+# x = 1
+# #x = x+5 #6
+# x += 5
+# print(x)
+
+x = 2
+#x = x*5 #10
+x *= 5
+print(x)
