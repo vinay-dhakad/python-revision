@@ -74,7 +74,7 @@
 # print('C' in name) #true , # in is a keyword checks presence.
 
 
-#practice 2
+# #practice 2
 # a = float(input("Price of product_1: "))
 # b = float(input("Price of product_2: "))
 # c = float(input("Price of product_3: "))
@@ -106,7 +106,74 @@
 # x += 5
 # print(x)
 
-x = 2
-#x = x*5 #10
-x *= 5
-print(x)
+# x = 2
+# #x = x*5 #10
+# x *= 5
+# print(x)
+
+
+#OPERATOR PRECEDENCE
+
+# ans = (2 + 3) * 3 #higher predence- ()- paranthesis
+# print(ans)
+
+
+#COMPARISON OPERATORS
+#used to compare two operators. give ans in true or false form
+# < , > , =< , >= , == (equal to) , != (not equal to)
+# print(2>3)
+# print(2==2)
+
+
+#LOGICAL OPERATORS
+# or , and , not 
+
+# print(3>5 or 3<4) #true because if any of the statement is true(correct) is always gives true
+# print(5>2 and 4<4) #false because if any of the statement is false(wrong) is always gives false result.
+# print(not 3>1) #false because it gives opposite of given statement.
+
+
+#CONDITIONAL STATEMENTS
+
+# age = 17
+# #indentation --- proper spacing (tab)
+# if age>=18:
+#     print("you can drive")
+
+
+# elif age<=17:
+#     print("you can drive when police is not there")
+
+# print("you can dance")# #out of block irrespective of the exporession
+
+# marks = 59
+# if 80<= marks:
+#     print("A")
+# elif 60<=marks and marks<80:
+#     print("B")
+# # elif 60> marks:
+# #     print("C")
+# else:             #else we write after every conditn checked by us , it is used for last case.
+#     print("C")
+
+
+#PRACTICE 3
+
+a = float(input("Enter value of a: "))
+b = float(input("Enter value of b: "))
+operator = (input("Enter the operation(+, -, /, **, %, *): "))
+if operator == 'a*b':
+       print(a*b)
+
+elif operator == '+':
+        print(a+b)
+elif operator == '-':
+        print(a-b)
+elif operator == '/':
+        print(a/b)
+elif operator == '%':
+        print(a%b)
+elif operator == '**':
+        print(a**b)
+else:
+        print("INVALID OPERATION")
