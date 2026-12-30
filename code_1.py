@@ -157,23 +157,58 @@
 #     print("C")
 
 
-#PRACTICE 3
+#PRACTICE 3 
+#CALCULATOR
 
-a = float(input("Enter value of a: "))
-b = float(input("Enter value of b: "))
-operator = (input("Enter the operation(+, -, /, **, %, *): "))
-if operator == 'a*b':
-       print(a*b)
+# a = float(input("Enter value of a: "))
+# b = float(input("Enter value of b: "))
+# operator = (input("Enter the operation(+, -, /, **, %, *): "))
+# if operator == 'a*b':
+#        print(a*b)
 
-elif operator == '+':
-        print(a+b)
-elif operator == '-':
-        print(a-b)
-elif operator == '/':
-        print(a/b)
-elif operator == '%':
-        print(a%b)
-elif operator == '**':
-        print(a**b)
-else:
-        print("INVALID OPERATION")
+# elif operator == '+':
+#         print(a+b)
+# elif operator == '-':
+#         print(a-b)
+# elif operator == '/':
+#         print(a/b)
+# elif operator == '%':
+#         print(a%b)
+# elif operator == '**':
+#         print(a**b)
+# else:
+#         print("INVALID OPERATION")
+
+
+#RANGE
+
+# range(5) # [0, 1, 2, 3, 4]
+# range(n) # 0 to n-1
+
+# nums = range(5)
+# print(nums)
+
+#1 to 5
+# range(1, 6)
+
+# range(start=0, stop, step=0) #by default values
+
+#LOOPS => repeat any task/work.
+
+# counter = 1
+# while counter <=5:
+#     print("HULK")
+#     counter += 1
+
+# print("end of code")
+
+# i = 1
+# while i <=5:
+#     print(i)
+#     i += 1
+
+# print("end of code")
+
+i = 1
+while i <=5:
+    print(i)
